@@ -10,6 +10,7 @@ import {
   loadAccessLogs,
 } from '@/shared/lib/storage';
 import { createLabeledDescriptor, faceapi } from '@/shared/lib/face-api';
+import { STORAGE_KEYS } from '@/shared/config/constants';
 
 interface UserState {
   users: User[];
@@ -158,3 +159,14 @@ export const useUserStore = create<UserState>((set, get) => ({
     saveAccessLogs([]);
   },
 }));
+
+// 다른 탭에서 저장소가 바뀌면(예: 홈의 전체 삭제) 이 탭의 메모리 상태를 다시 읽는다.
+// 그러지 않으면 이 탭이 다음에 저장할 때 삭제 전 데이터를 되살린다.
+if (typeof window !== 'undefined') {
+  window.addEventListener('storage', (e) => {
+    const watched = e.key === null || e.key === STORAGE_KEYS.USERS || e.key === STORAGE_KEYS.ACCESS_LOGS;
+    if (watched && useUserStore.getState().isHydrated) {
+      useUserStore.getState().hydrate();
+    }
+  });
+}
