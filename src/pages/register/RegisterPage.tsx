@@ -355,7 +355,7 @@ export function RegisterPage() {
 
                 {/* 안내 메시지 */}
                 <div className="p-3 portrait:p-4 xl:p-4 2xl:p-5 bg-blue-50 border border-blue-200 rounded-lg xl:rounded-xl">
-                  <h4 className="font-medium text-blue-800 mb-1.5 portrait:mb-2 xl:mb-2 2xl:mb-3 text-xs portrait:text-sm xl:text-sm 2xl:text-base 3xl:text-lg">등록 팁</h4>
+                  <h3 className="font-medium text-blue-800 mb-1.5 portrait:mb-2 xl:mb-2 2xl:mb-3 text-xs portrait:text-sm xl:text-sm 2xl:text-base 3xl:text-lg">등록 팁</h3>
                   <ul className="text-[10px] portrait:text-xs xl:text-xs 2xl:text-sm 3xl:text-base text-blue-700 space-y-0.5 portrait:space-y-1 xl:space-y-1 2xl:space-y-1.5">
                     <li>• 카메라를 정면으로 바라봐주세요</li>
                     <li>• 얼굴이 초록색 박스 안에 들어오도록 해주세요</li>

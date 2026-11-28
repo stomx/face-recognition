@@ -115,6 +115,7 @@ export const SettingsPanel = memo(function SettingsPanel({
         {variant === 'modal' && (
           <button
             onClick={modal.onClose}
+            aria-label="닫기"
             className="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:text-white hover:bg-gray-700 transition-colors cursor-pointer"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -139,8 +140,9 @@ export const SettingsPanel = memo(function SettingsPanel({
       <div className="space-y-6 mb-6">
         {/* 해상도 선택 */}
         <div>
-          <label className="block text-gray-400 text-lg mb-4">해상도</label>
+          <label htmlFor="settings-resolution" className="block text-gray-400 text-lg mb-4">해상도</label>
           <select
+            id="settings-resolution"
             value={settings.current.resolution}
             onChange={(e) => settings.onChange({ resolution: e.target.value as Resolution })}
             className="w-full px-4 py-3 bg-gray-800 text-white border border-gray-700 rounded-2xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all cursor-pointer"
@@ -167,15 +169,15 @@ export const SettingsPanel = memo(function SettingsPanel({
         <StatsGrid layout="grid-3">
           <div className="text-center">
             <p className="text-3xl font-bold text-white">{context.stats.usersCount}</p>
-            <p className="text-sm text-gray-500">등록 사용자</p>
+            <p className="text-sm text-gray-400">등록 사용자</p>
           </div>
           <div className="text-center">
             <p className="text-3xl font-bold text-green-400">{context.stats.todaySuccessCount}</p>
-            <p className="text-sm text-gray-500">승인</p>
+            <p className="text-sm text-gray-400">승인</p>
           </div>
           <div className="text-center">
             <p className="text-3xl font-bold text-red-400">{context.stats.todayFailCount}</p>
-            <p className="text-sm text-gray-500">거부</p>
+            <p className="text-sm text-gray-400">거부</p>
           </div>
         </StatsGrid>
       </div>
