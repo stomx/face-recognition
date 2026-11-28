@@ -22,7 +22,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-4">
+    <main className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-4">
       <div className="max-w-4xl w-full">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
@@ -98,10 +98,8 @@ export default function Home() {
         </div>
 
         <div className="mt-8 text-center">
-          <Link href="/register">
-            <button className="text-blue-600 hover:text-blue-700 font-medium">
-              사용자 등록 →
-            </button>
+          <Link href="/register" className="text-blue-600 hover:text-blue-700 font-medium">
+            사용자 등록 →
           </Link>
         </div>
 
@@ -119,6 +117,6 @@ export default function Home() {
           </button>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

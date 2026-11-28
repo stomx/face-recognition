@@ -51,7 +51,7 @@ export function UserListSection({
               }
               title="아직 등록된 사용자가 없습니다"
               description="위에서 첫 번째 사용자를 등록해보세요!"
-              className="py-6 portrait:py-8 xl:py-8 2xl:py-10 3xl:py-12 text-gray-500"
+              className="py-6 portrait:py-8 xl:py-8 2xl:py-10 3xl:py-12 text-gray-600"
             />
           ) : (
             <div className="space-y-2 portrait:space-y-3 xl:space-y-3 2xl:space-y-4 3xl:space-y-5">

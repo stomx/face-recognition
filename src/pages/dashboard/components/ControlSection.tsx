@@ -73,10 +73,11 @@ export function ControlSection({
         <div className="grid grid-cols-3 gap-3 hd-l:gap-4 fhd-l:gap-5 qhd-l:gap-6">
           {/* 해상도 선택 */}
           <div className="glass-light rounded-2xl border-2 border-white/30 p-3 hd-l:p-4 fhd-l:p-4 qhd-l:p-5 hover:border-blue-400/50 transition-all">
-            <label className="block text-[10px] hd-l:text-xs fhd-l:text-xs qhd-l:text-sm text-gray-600 font-bold mb-2 hd-l:mb-2.5 fhd-l:mb-3 qhd-l:mb-3 uppercase tracking-wide">
+            <label htmlFor="dashboard-resolution" className="block text-[10px] hd-l:text-xs fhd-l:text-xs qhd-l:text-sm text-gray-600 font-bold mb-2 hd-l:mb-2.5 fhd-l:mb-3 qhd-l:mb-3 uppercase tracking-wide">
               해상도
             </label>
             <select
+              id="dashboard-resolution"
               value={resolution}
               onChange={(e) => onResolutionChange(e.target.value as Resolution)}
               className="w-full px-3 py-2 hd-l:px-3.5 hd-l:py-2.5 fhd-l:px-4 fhd-l:py-3 qhd-l:px-5 qhd-l:py-3.5 bg-gray-50 border-2 border-gray-200 rounded-lg text-gray-900 text-xs hd-l:text-sm fhd-l:text-sm qhd-l:text-base font-bold focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all cursor-pointer"
@@ -97,7 +98,7 @@ export function ControlSection({
                 onClick={() => onOrientationChange('landscape')}
                 className={`px-2 py-2 hd-l:py-2.5 fhd-l:py-3 qhd-l:py-3.5 rounded-lg text-[10px] hd-l:text-xs fhd-l:text-xs qhd-l:text-sm font-bold transition-all cursor-pointer ${
                   orientation === 'landscape'
-                    ? 'bg-blue-500 text-white shadow-md'
+                    ? 'bg-blue-600 text-white shadow-md'
                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
                 }`}
               >
@@ -107,7 +108,7 @@ export function ControlSection({
                 onClick={() => onOrientationChange('portrait')}
                 className={`px-2 py-2 hd-l:py-2.5 fhd-l:py-3 qhd-l:py-3.5 rounded-lg text-[10px] hd-l:text-xs fhd-l:text-xs qhd-l:text-sm font-bold transition-all cursor-pointer ${
                   orientation === 'portrait'
-                    ? 'bg-blue-500 text-white shadow-md'
+                    ? 'bg-blue-600 text-white shadow-md'
                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
                 }`}
               >
@@ -125,7 +126,7 @@ export function ControlSection({
               onClick={onCameraToggle}
               className={`w-full px-3 py-2 hd-l:py-2.5 fhd-l:py-3 qhd-l:py-3.5 rounded-lg text-xs hd-l:text-sm fhd-l:text-sm qhd-l:text-base font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${
                 isCameraOn
-                  ? 'bg-red-500 text-white hover:bg-red-600 shadow-md'
+                  ? 'bg-red-600 text-white hover:bg-red-700 shadow-md'
                   : 'bg-green-500 text-white hover:bg-green-600 shadow-md'
               }`}
             >

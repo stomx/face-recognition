@@ -61,7 +61,7 @@ export function DashboardHeader({
             </svg>
             <div>
               <div className="text-xs text-green-700 font-bold">{todaySuccessCount}</div>
-              <div className="text-[9px] text-green-600">승인</div>
+              <div className="text-[9px] text-green-700">승인</div>
             </div>
           </div>
 
@@ -71,7 +71,7 @@ export function DashboardHeader({
             </svg>
             <div>
               <div className="text-xs text-red-700 font-bold">{todayFailCount}</div>
-              <div className="text-[9px] text-red-600">거부</div>
+              <div className="text-[9px] text-red-700">거부</div>
             </div>
           </div>
 
@@ -98,6 +98,7 @@ export function DashboardHeader({
           </div>
           <IconButton
             onClick={onNavigateHome}
+            title="홈으로"
             icon={
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />

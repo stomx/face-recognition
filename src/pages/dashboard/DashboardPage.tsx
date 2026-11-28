@@ -131,7 +131,7 @@ export function DashboardPage() {
   const LayoutComponent = camera.orientation === 'portrait' ? PortraitLayout : LandscapeLayout;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 via-blue-50 to-gray-50 flex items-center justify-center p-4 lg:p-8">
+    <main className="min-h-screen bg-gradient-to-br from-gray-50 via-blue-50 to-gray-50 flex items-center justify-center p-4 lg:p-8">
       {/* 대시보드 프레임 */}
       <div
         className="shadow-2xl rounded-3xl overflow-hidden bg-white border border-gray-200"
@@ -169,6 +169,6 @@ export function DashboardPage() {
           }}
         />
       )}
-    </div>
+    </main>
   );
 }

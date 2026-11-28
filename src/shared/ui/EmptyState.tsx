@@ -16,7 +16,7 @@ export function EmptyState({ icon, title, description, action, className = '' }:
       </div>
       <p className="text-sm font-medium">{title}</p>
       {description && (
-        <p className="text-xs mt-1 opacity-70">{description}</p>
+        <p className="text-xs mt-1">{description}</p>
       )}
       {action && (
         <div className="mt-4">
