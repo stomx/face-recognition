@@ -200,7 +200,7 @@ export const SettingsPanel = memo(function SettingsPanel({
         onClick={modal.onClose}
       >
         <div
-          className="bg-gray-900 rounded-3xl p-8 max-w-lg w-full mx-4 shadow-2xl"
+          className="bg-gray-900 rounded-3xl p-8 max-w-lg w-full mx-4 shadow-2xl max-h-[calc(100dvh-2rem)] overflow-y-auto"
           onClick={(e) => e.stopPropagation()}
         >
           {content}
