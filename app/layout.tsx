@@ -18,7 +18,7 @@ const playfair = Playfair_Display({
   weight: ['400', '500', '600', '700', '800', '900'],
 });
 
-const siteUrl = "https://face-recognition.pages.dev";
+const siteUrl = "https://face-recognition.stomx.net";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
