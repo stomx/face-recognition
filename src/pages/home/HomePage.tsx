@@ -135,8 +135,9 @@ export function HomePage() {
       <div
         className="glass rounded-3xl overflow-hidden relative animate-scaleIn"
         style={{
-          width: `${displayWidth}px`,
-          height: `${displayHeight}px`,
+          // 선택한 해상도를 최대 크기로 두고, 화면(패딩 p-8 제외)보다 크면 화면에 맞춘다
+          width: `min(${displayWidth}px, 100%)`,
+          height: `min(${displayHeight}px, calc(100dvh - 4rem))`,
         }}
       >
         <div className="w-full h-full bg-black overflow-hidden relative">
