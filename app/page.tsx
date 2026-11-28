@@ -1,8 +1,26 @@
 'use client';
 
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { STORAGE_KEYS } from '@/shared/config/constants';
+
+const STORED_KEYS = [STORAGE_KEYS.USERS, STORAGE_KEYS.ACCESS_LOGS];
 
 export default function Home() {
+  const [hasStoredData, setHasStoredData] = useState(false);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- localStorage는 마운트 뒤에만 읽을 수 있음
+    setHasStoredData(STORED_KEYS.some((key) => localStorage.getItem(key) !== null));
+  }, []);
+
+  const handleClearData = () => {
+    if (!window.confirm('이 브라우저에 저장된 얼굴과 출입 기록을 모두 삭제할까요?')) return;
+    STORED_KEYS.forEach((key) => localStorage.removeItem(key));
+    // 다른 화면에서 메모리에 올려 둔 데이터가 다시 저장되지 않도록 새로 불러온다
+    window.location.reload();
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-4">
       <div className="max-w-4xl w-full">
@@ -85,6 +103,20 @@ export default function Home() {
               사용자 등록 →
             </button>
           </Link>
+        </div>
+
+        <div className="mt-6 text-center text-sm text-gray-600">
+          <p>
+            얼굴 데이터와 출입 기록은 이 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다.
+          </p>
+          <button
+            type="button"
+            onClick={handleClearData}
+            disabled={!hasStoredData}
+            className="mt-2 text-red-700 hover:text-red-800 font-medium underline disabled:text-gray-600 disabled:no-underline disabled:cursor-not-allowed"
+          >
+            {hasStoredData ? '저장된 얼굴·기록 삭제' : '저장된 얼굴·기록 없음'}
+          </button>
         </div>
       </div>
     </div>
