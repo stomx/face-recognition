@@ -23,10 +23,10 @@ const siteUrl = "https://face-recognition.stomx.net";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "얼굴 인식 출입 통제 시스템",
+    default: "웹캠 AI 얼굴인식 출입통제 데모 — 설치 없이 브라우저에서 바로 테스트",
     template: "%s | 얼굴 인식 출입 통제",
   },
-  description: "AI 기반 얼굴 인식으로 안전하고 빠른 출입 통제를 경험하세요. 실시간 얼굴 감지, 사용자 등록, 출입 기록 관리 기능을 제공합니다.",
+  description: "서버 전송 없이 브라우저에서 바로 동작하는 AI 얼굴인식 출입통제 실시간 데모. 얼굴 등록·감지·출입 기록까지 무료로 체험해 보세요.",
   keywords: ["얼굴 인식", "출입 통제", "Face Recognition", "Access Control", "AI", "보안 시스템"],
   authors: [{ name: "stomx" }],
   creator: "stomx",
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: siteUrl,
     siteName: "얼굴 인식 출입 통제 시스템",
-    title: "얼굴 인식 출입 통제 시스템",
-    description: "AI 기반 얼굴 인식으로 안전하고 빠른 출입 통제를 경험하세요.",
+    title: "웹캠 AI 얼굴인식 출입통제 데모 — 설치 없이 브라우저에서 바로 테스트",
+    description: "서버 전송 없이 브라우저에서 바로 동작하는 AI 얼굴인식 출입통제 실시간 데모. 얼굴 등록·감지·출입 기록까지 무료로 체험해 보세요.",
     images: [
       {
         url: "/og-image.png",
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "얼굴 인식 출입 통제 시스템",
-    description: "AI 기반 얼굴 인식으로 안전하고 빠른 출입 통제를 경험하세요.",
+    title: "웹캠 AI 얼굴인식 출입통제 데모 — 설치 없이 브라우저에서 바로 테스트",
+    description: "서버 전송 없이 브라우저에서 바로 동작하는 AI 얼굴인식 출입통제 실시간 데모. 얼굴 등록·감지·출입 기록까지 무료로 체험해 보세요.",
     images: ["/og-image.png"],
   },
   robots: {
